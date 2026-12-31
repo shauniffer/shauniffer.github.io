@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.shauniverse.pookiequest2vr",
+    "sha256_cert_fingerprints": ["4E:C1:77:B1:00:2C:C4:5D:F0:C5:11:4E:28:8A:3B:EF:B1:2F:41:B4:BC:4D:E4:6A:4C:19:0A:A8:11:BB:46:E3"]
+  }
+}]
