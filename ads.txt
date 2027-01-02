@@ -1,0 +1,8 @@
+# Creepy Crawler TV ads.txt - PLACEHOLDER, NO AD NETWORK AUTHORIZED YET
+# This file lives at the root of shauniffer.github.io so AdSense can find it
+# when Shaun personally creates his AdSense account. Ads are planned for the
+# Creepy Crawler TV page only, not the studio site. No ads are live yet.
+# After Google gives Shaun his real publisher ID, replace the placeholder
+# line below with the exact line from AdSense, for example:
+# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
+placeholder.example.com, placeholder, DIRECT, placeholder
